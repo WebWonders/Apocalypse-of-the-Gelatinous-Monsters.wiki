@@ -1,0 +1,3 @@
+Welcome to the Apocalypse-of-the-Gelatinous-Monsters wiki!
+
+This project and such is brand spankin' new, so barely anything is done...
